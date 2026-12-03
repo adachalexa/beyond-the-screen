@@ -10,11 +10,8 @@ Five pre-production marketing rules shown on six film campaigns. SMACC Fall 2026
 ## Files
 - index.html: the whole site
 - odyssey.jpg, barbie.jpg, sinners.jpg, obsession.jpg, aby.jpg, backrooms.jpg: film posters
+- team-*.jpg: team headshots
 - playbook-deck.pdf: the deck behind the footer button (replace with the final deck, same file name)
 
-## Adding the team
-Upload headshots at the top level (e.g. alexa.jpg). In index.html, find "const TEAM =" and replace the placeholder list with:
-const TEAM = [
-  {name:'Full Name', role:'Research lane', img:'alexa.jpg', li:'https://www.linkedin.com/in/...'},
-  ...8 people...
-];
+## Team
+Headshots are the team-*.jpg files. Names, roles and LinkedIn links are in index.html under "const TEAM" (the professor is "const PROF").
